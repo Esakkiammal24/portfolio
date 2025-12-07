@@ -1,0 +1,283 @@
+/* ------------------ GLOBAL ------------------ */
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', serif;
+}
+
+/* ------------------ NAVIGATION ------------------ */
+nav ul {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 30px;
+    list-style-type: none;
+    flex-wrap: wrap;
+}
+
+nav ul li h1 {
+    color: beige;
+    font-size: 28px;
+}
+
+nav ul a {
+    color: beige;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul a:hover {
+    background-color: burlywood;
+    color: black;
+    border-radius: 5px;
+}
+
+/* ------------------ HERO SECTION ------------------ */
+img {
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    float: right;
+    margin: 40px;
+}
+
+p {
+    color: beige;
+    font-size: 28px;
+    margin-top: 150px;
+    margin-left: 50px;
+}
+
+#frontabout {
+    color: beige;
+    font-size: 18px;
+    margin: 20px 150px 0 150px;
+}
+
+#about {
+    font-size: 24px;
+    color: beige;
+    margin-left: 100px;
+}
+
+/* ------------------ CARD SECTION ------------------ */
+:root{
+  --bg: #fafafa;
+  --card-bg: #ffffff;
+  --accent: black;
+  --muted: #6b6b6b;
+  --shadow: 0 6px 18px rgba(0,0,0,0.08);
+  
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin: 80px 80px;
+
+}
+
+.card{
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+
+.card-img{
+    width: 250px;
+  height: 160px;
+  
+}
+
+.card-body{
+
+  display: flex;
+  flex-direction: column;
+  
+  flex: 1;
+}
+
+.card-title{
+  margin: 2;
+  font-size: 18px;
+ margin-left: 5px;
+}
+
+.card-text{
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+  margin-top: -1px;
+}
+
+.card-btn{
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  width: fit-content;
+}
+
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* ------------------ CONTACT SECTION ------------------ */
+.contact-container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-heading {
+    font-size: 32px;
+    color: white;
+}
+
+.contact-info {
+    font-size: 16px;
+    color: #bbb;
+}
+
+.contact-details {
+    font-size: 15px;
+    color: #ddd;
+}
+
+.contact-form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.send-btn {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+.send-btn:hover {
+    background: #5c2e17;
+}
+
+.success-msg {
+    color: wheat;
+    font-size: 18px;
+    font-weight: bold;
+    display: none;
+}
+
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.contact-icons .icon {
+    font-size: 32px;
+    color: black;
+    background: #fff;
+    padding: 15px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.contact-icons .icon:hover {
+    transform: translateY(-6px);
+    background: brown;
+    color: white;
+}
+
+/* ------------------ RESPONSIVE (MOBILE + TAB) ------------------ */
+
+/* Tablet */
+@media (max-width: 1000px){
+    nav ul {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    img {
+        float: none;
+        margin: 20px auto;
+        display: block;
+    }
+
+    p {
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    #frontabout {
+        margin: 20px;
+        text-align: center;
+    }
+
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+        margin: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 620px){
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li h1 {
+        margin-right: 0;
+    }
+
+    img {
+        width: 250px;
+        height: 250px;
+    }
+
+    p {
+        font-size: 22px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    #about {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .cards{
+        grid-template-columns: 1fr;
+        margin: 20px;
+    }
+
+    .card-img{
+        height: 200px;
+    }
+}
